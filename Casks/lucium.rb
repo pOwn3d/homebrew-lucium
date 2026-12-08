@@ -1,8 +1,8 @@
 # Written by scripts/make-cask.mjs of the Lucium repository, from the published disk image and its sum.
 # Do not edit by hand: run the script again (docs/community/homebrew.md in that repository).
 cask "lucium" do
-  version "1.1.16"
-  sha256 "a8ec47217c19091888c0ef20c901e976afc66cc027b4ddbc744b1de24ee5837c"
+  version "1.1.17"
+  sha256 "ce4fa35a4cd597b0419378f3ebab5448cd2d12894da00aa98d3e6831a062f3f3"
 
   url "https://lucium.app/updates/darwin-arm64/Lucium-#{version}-arm64.dmg"
   name "Lucium"
